@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-main: #FAFAF9;
+    --surface-main: #FFFFFF;
+    --surface-muted: #F4F4F5;
+    --border-main: #E4E4E7;
+    --text-main: #1A1D23;
+    --text-muted: #636875;
+    --primary-color: #6D5EF5;
+    --secondary-color: #F5A623;
+    --success-color: #3DD68C;
+  }
+
+  .dark {
+    --bg-main: #0F1115;
+    --surface-main: #1A1D23;
+    --surface-muted: #242831;
+    --border-main: #2A2E39;
+    --text-main: #F2F2F5;
+    --text-muted: #8B8F9A;
+    --primary-color: #6D5EF5;
+    --secondary-color: #F5A623;
+    --success-color: #3DD68C;
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(140, 145, 160, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(140, 145, 160, 0.45);
+}
+
+/* Restrained motion respects prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
