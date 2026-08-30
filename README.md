@@ -107,7 +107,7 @@ flowchart TD
 <img width="1280" height="976" alt="image" src="https://github.com/user-attachments/assets/3159b723-e2a2-4bc4-b21a-23306692ce07" />
 
 ### RAG performance and analytics
-![Uploading image.png…]()
+<img width="1216" height="523" alt="image" src="https://github.com/user-attachments/assets/e39d906c-1c3c-41c3-b20b-b33f2c85bc03" />
 
 
 
@@ -227,7 +227,27 @@ Submits user rating (`up` or `down`) with optional comments.
 
 ---
 
-## ⚙️ Setup & Installation Instructions
+## ⚙️ Setup & Installation (Standalone)
+### (1) Get the release (*.tar.gz) file
+### (2) Extract the archive
+```bash
+tar -xzf release/campusmind-standalone-v1.0.0.tar.gz -C dist/
+```
+### (3) Launch production server
+```bash
+ PORT=3001 node dist/server.js
+```                                                                                                                                                                                                                                            
+  ### 🐳 3. Multi-Stage Docker Container Deployment                                                                                                                                                                                                                   
+#### Build lightweight container image                                                                                                                                                                                                                               
+    ```bash
+    docker build -t campusmind:latest
+    ```
+ #### Run container on port 3001
+ ```bash
+    docker run -d -p 3001:3001 --name campusmind-app campusmind:latest
+```
+
+## Setup and Installation Instructions
 
 ### Prerequisites
 - Node.js 18.x or 20.x
