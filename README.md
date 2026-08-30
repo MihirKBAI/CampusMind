@@ -94,8 +94,24 @@ flowchart TD
 
 ---
 
-## 🖼️ User Interface & Wireframes
+## 🖼️ User Interface
+### Authenticate
+<img width="446" height="312" alt="image" src="https://github.com/user-attachments/assets/7ad0bfe1-1433-4b8e-bef6-66f82593c334" />
 
+### Start with a recommended inquiry
+<img width="576" height="559" alt="image" src="https://github.com/user-attachments/assets/5e59bddc-eeeb-41be-bef7-8f706bec8375" />
+
+<img width="2064" height="721" alt="image" src="https://github.com/user-attachments/assets/4e615d91-9702-4bd1-a150-f9d726fae8a5" />
+
+### Admin access
+<img width="1280" height="976" alt="image" src="https://github.com/user-attachments/assets/3159b723-e2a2-4bc4-b21a-23306692ce07" />
+
+### RAG performance and analytics
+![Uploading image.png…]()
+
+
+
+## Wireframes
 ### 1. Student Chat Interface
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
